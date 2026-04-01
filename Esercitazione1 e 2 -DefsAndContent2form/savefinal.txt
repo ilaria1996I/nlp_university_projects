@@ -1,0 +1,50 @@
+!!!!emotion
+{'feel': 22, 'feeling': 6, 'find': 2, 'impression': 2, 'palpate': 2, 'touch': 2, 'spirit': 2, 'temper': 1, 'climate': 1, 'mood': 1}
+{'impression': 12, 'stamp': 2, 'depression': 2, 'mental_picture': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'spirit': 10, 'liveliness': 2, 'heart': 2, 'intent': 2, 'emotional_state': 2, 'temper': 1, 'climate': 1, 'mood': 1}
+{'touch': 38, 'equal': 2, 'tint': 2, 'partake': 2, 'allude': 2, 'refer': 2, 'contact': 2, 'affect': 2, 'reach': 2, 'temper': 1, 'climate': 1, 'mood': 1}
+{'feel': 26, 'find': 2, 'tactile_property': 2, 'palpate': 2, 'spirit': 2, 'temper': 1, 'climate': 1, 'mood': 1}
+{'find': 12, 'discover': 4, 'discovery': 4, 'rule': 2, 'line_up': 2, 'recover': 2, 'witness': 2, 'find_oneself': 2, 'determine': 2, 'detect': 2, 'receive': 2, 'temper': 1, 'climate': 1, 'mood': 1}
+{'palpate': 2, 'mood': 1, 'climate': 1, 'temper': 1}
+{'mental': 8, 'genial': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'kind': 2, 'affable': 2, 'genial': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'temper': 13, 'chasten': 2, 'anneal': 2, 'pique': 2, 'mood': 1, 'climate': 1}
+{'climate': 5, 'mood': 1, 'temper': 1}
+{'mood': 3, 'temper': 3, 'climate': 3}
+!!!!person
+{'individual': 5, 'homosexual': 2, 'homo': 2, 'person': 1}
+{'human': 6, 'individual': 5, 'homo': 2, 'person': 1}
+{'life': 20, 'individual': 5, 'life_sentence': 2, 'liveliness': 2, 'biography': 2, 'animation': 2, 'person': 1}
+{'living': 12, 'individual': 5, 'live': 4, 'life': 2, 'support': 2, 'populate': 2, 'survive': 2, 'be': 2, 'exist': 2, 'know': 2, 'surviving': 2, 'animation': 2, 'person': 1}
+{'animation': 8, 'individual': 5, 'vivification': 2, 'liveliness': 2, 'person': 1}
+{'support': 24, 'individual': 5, 'accompaniment': 2, 'corroborate': 2, 'defend': 2, 'digest': 2, 'patronize': 2, 'subscribe': 2, 'back': 2, 'hold': 2, 'confirm': 2, 'documentation': 2, 'person': 1}
+{'individual': 5, 'populate': 4, 'person': 1}
+{'live': 20, 'individual': 5, 'alive': 4, 'bouncy': 2, 'hot': 2, 'populate': 2, 'survive': 2, 'be': 2, 'exist': 2, 'know': 2, 'person': 1}
+{'individual': 5, 'survive': 4, 'outlive': 2, 'exist': 2, 'person': 1}
+{'individual': 5, 'exist': 4, 'person': 1}
+{'be': 16, 'individual': 5, 'equal': 2, 'embody': 2, 'constitute': 2, 'cost': 2, 'exist': 2, 'beryllium': 2, 'person': 1}
+{'know': 20, 'individual': 5, 'sleep_together': 2, 'acknowledge': 2, 'person': 1}
+{'individual': 5, 'survive': 4, 'outlive': 2, 'exist': 2, 'surviving': 2, 'person': 1}
+{'individual': 5, 'entity': 2, 'person': 1}
+{'be': 16, 'individual': 5, 'equal': 2, 'embody': 2, 'being': 2, 'organism': 2, 'constitute': 2, 'cost': 2, 'exist': 2, 'person': 1}
+{'individual': 5, 'organism': 4, 'person': 1}
+{'be': 16, 'individual': 5, 'equal': 2, 'embody': 2, 'constitute': 2, 'cost': 2, 'exist': 2, 'beryllium': 2, 'person': 1}
+{'individual': 5, 'exist': 4, 'person': 1}
+{'equal': 8, 'individual': 5, 'adequate': 2, 'peer': 2, 'person': 1}
+{'individual': 5, 'constitute': 2, 'appoint': 2, 'form': 2, 'establish': 2, 'person': 1}
+{'individual': 5, 'embody': 4, 'incarnate': 2, 'person': 1}
+{'cost': 6, 'individual': 5, 'price': 2, 'monetary_value': 2, 'person': 1}
+{'individual': 5, 'sentient': 4, 'person': 1}
+{'person': 7, 'individual': 5}
+{'individual': 15, 'person': 3}
+!!!!revenge
+{'negative': 18, 'veto': 2, 'damaging': 2, 'minus': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'veto': 6, 'forbid': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'damaging': 4, 'damage': 4, 'mood': 1, 'temper': 1, 'climate': 1}
+{'minus': 4, 'subtraction': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'desire': 10, 'hope': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'hope': 16, 'promise': 2, 'mood': 1, 'temper': 1, 'climate': 1}
+{'temper': 13, 'chasten': 2, 'anneal': 2, 'pique': 2, 'mood': 1, 'climate': 1}
+{'climate': 5, 'mood': 1, 'temper': 1}
+{'mood': 3, 'temper': 3, 'climate': 3}
+!!!!final

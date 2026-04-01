@@ -1,0 +1,65 @@
+// <Lattice object of 4 atoms 17 concepts 4 coatoms at 0x272e8011f90>
+digraph Lattice {
+	node [label="" shape=circle style=filled width=.25]
+	edge [dir=none labeldistance=1.5 minlen=2]
+	c0
+	c1
+	c1 -> c1 [color=transparent headlabel=italia labelangle=270]
+	c1 -> c0
+	c2
+	c2 -> c2 [color=transparent headlabel=grecia labelangle=270]
+	c2 -> c0
+	c3
+	c3 -> c3 [color=transparent headlabel=francia labelangle=270]
+	c3 -> c0
+	c4
+	c4 -> c4 [color=transparent headlabel="polonia turchia" labelangle=270]
+	c4 -> c0
+	c5
+	c5 -> c2
+	c5 -> c3
+	c6
+	c6 -> c6 [color=transparent headlabel=germania labelangle=270]
+	c6 -> c3
+	c7
+	c7 -> c7 [color=transparent headlabel="islanda norvegia" labelangle=270]
+	c7 -> c7 [color=transparent labelangle=90 taillabel="statura>180"]
+	c7 -> c2
+	c8
+	c8 -> c1
+	c8 -> c5
+	c9
+	c9 -> c3
+	c9 -> c4
+	c10
+	c10 -> c5
+	c10 -> c6
+	c11
+	c11 -> c11 [color=transparent headlabel=statiUniti labelangle=270]
+	c11 -> c11 [color=transparent labelangle=90 taillabel=OcchiColoreScuro]
+	c11 -> c1
+	c11 -> c4
+	c12
+	c12 -> c12 [color=transparent labelangle=90 taillabel=euro]
+	c12 -> c8
+	c12 -> c10
+	c13
+	c13 -> c13 [color=transparent labelangle=90 taillabel="AB+>7%"]
+	c13 -> c6
+	c13 -> c9
+	c14
+	c14 -> c14 [color=transparent headlabel=regnoUnito labelangle=270]
+	c14 -> c14 [color=transparent labelangle=90 taillabel="vitaMedia>80"]
+	c14 -> c7
+	c14 -> c10
+	c15
+	c15 -> c15 [color=transparent labelangle=90 taillabel=CapelliColoreScuro]
+	c15 -> c8
+	c15 -> c9
+	c15 -> c11
+	c16
+	c16 -> c12
+	c16 -> c13
+	c16 -> c14
+	c16 -> c15
+}
